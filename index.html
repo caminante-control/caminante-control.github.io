@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>CAMINANTE Mobile</title>
+<meta name="theme-color" content="#0b6b3a">
+<link rel="manifest" href="caminante.webmanifest">
+<link rel="icon" href="icono-192.png">
+<link rel="stylesheet" href="estilo.css?v=d3ea47c23fa7">
+</head>
+<body>
+<main>
+<h1>CAMINANTE</h1>
+<section id="orden" hidden>
+<p id="detalle"></p>
+<dl>
+<dt>Departamento</dt><dd id="departamento"></dd>
+<dt>Agente</dt><dd id="agente"></dd>
+<dt>Tarea</dt><dd id="accion"></dd>
+<dt>Documento</dt><dd id="objeto"></dd>
+<dt>Encargo</dt><dd id="encargo" class="fijo"></dd>
+<dt>Huella</dt><dd id="huella" class="fijo"></dd>
+</dl>
+<details><summary>Datos técnicos</summary><dl>
+<dt>Instalación</dt><dd id="instalacion" class="fijo"></dd>
+<dt>Emitida</dt><dd id="emitida"></dd>
+<dt>Número único</dt><dd id="unico" class="fijo"></dd>
+</dl></details>
+</section>
+<section id="alta" hidden><p>Este móvil podrá autorizar encargos de CAMINANTE. Se guardará una clave de acceso en tu gestor de contraseñas.</p></section>
+<p id="plazo" hidden></p>
+<p id="aviso" role="status" hidden></p>
+<p id="comparar" hidden>Huella de la clave: <strong id="corta" class="fijo"></strong></p>
+<div id="botones" hidden>
+<button id="autorizar" class="si" hidden>Autorizar</button>
+<button id="rechazar" class="no" hidden>Rechazar</button>
+<button id="registrar" class="si" hidden>Registrar este móvil</button>
+</div>
+<div id="enviar" hidden>
+<button id="compartir" class="si" hidden>Enviar por OneDrive</button>
+<a id="descargar">Descargar la respuesta</a>
+</div>
+<noscript><p>Hace falta JavaScript.</p></noscript>
+</main>
+<script type="module" src="autorizar.js?v=0e76af46e318"></script>
+</body>
+</html>

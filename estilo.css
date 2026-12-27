@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; --si: #0b6b3a; --no: #a3261d; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 18px/1.45 system-ui, sans-serif; background: Canvas; color: CanvasText; }
+main { max-width: 32rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
+h1 { font-size: 1rem; letter-spacing: .12em; margin: 0 0 1.25rem; opacity: .7; }
+#detalle { font-size: 1.35rem; font-weight: 600; margin: 0 0 1rem; overflow-wrap: anywhere; }
+dl { margin: 0; } dt { font-size: .8rem; opacity: .7; } dd { margin: 0 0 .7rem; overflow-wrap: anywhere; }
+.fijo { font-family: ui-monospace, monospace; font-size: .85rem; }
+button, #descargar { display: block; box-sizing: border-box; width: 100%; min-height: 3.5rem; margin: .8rem 0; font: 600 1.15rem system-ui, sans-serif; border-radius: .75rem; border: 2px solid transparent; }
+.si { background: var(--si); color: #fff; } .no { background: transparent; color: CanvasText; border-color: var(--no); }
+button:disabled { opacity: .5; } #descargar { text-align: center; padding: .9rem; font-weight: 400; color: LinkText; }
+#aviso { padding: .8rem 1rem; border-left: 4px solid; } .bien { border-color: var(--si) !important; } .mal { border-color: var(--no) !important; }
